@@ -1,0 +1,16 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+
+# Python cache (if any helper scripts are added)
+__pycache__/
+*.pyc
+
+# Claude Code / claude-flow runtime artifacts (auto-generated locally; not part of the skill)
+.claude-flow/
+.swarm/
+*.log
+
+# User's own exported designs — keep private, don't commit real client data
+samples/*.json
+!samples/homepage.example.json
